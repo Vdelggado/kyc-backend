@@ -21,12 +21,12 @@ import { RiskModule } from './risk/risk.module';
         password: configService.get<string>('DB_PASSWORD'),
         database: configService.get<string>('DB_NAME'),
         entities: [__dirname + '/**/*.entity{.ts,.js}'],
-        synchronize: false, 
-      options: {
-        encrypt: false, 
-        instanceName: 'SQLEXPRESS', 
-        trustServerCertificate: true,// En local suele dar menos problemas en false
-      },
+        synchronize: false,
+        options: {
+          encrypt: false,
+          instanceName: 'SQLEXPRESS',
+          trustServerCertificate: true,
+        },
       }),
     }),
     AuthModule,
@@ -37,4 +37,4 @@ import { RiskModule } from './risk/risk.module';
   controllers: [AppController],
   providers: [AppService],
 })
-export class AppModule {}
+export class AppModule { }

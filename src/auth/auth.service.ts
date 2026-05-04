@@ -46,7 +46,7 @@ export class AuthService {
         db: kyselyDB,
         type: 'mssql',
       },
-      secret: this.configService.get<string>('BETTER_AUTH_SECRET', 'secret_default123'),
+      secret: this.configService.get<string>('BETTER_AUTH_SECRET'),
       baseURL: this.configService.get<string>('BETTER_AUTH_URL', 'http://localhost:3001'),
     });
   }
